@@ -1,0 +1,32 @@
+{
+  "cSpell.words": [
+    "bmatrix",
+    "cmap",
+    "dctn",
+    "deflat",
+    "DTFT",
+    "dtypes",
+    "fftn",
+    "fftshift",
+    "idct",
+    "idctn",
+    "iinfo",
+    "imageio",
+    "imread",
+    "imshow",
+    "imwrite",
+    "itemsize",
+    "lenna",
+    "matplotlib",
+    "nbytes",
+    "ndarray",
+    "numpy",
+    "pyplot",
+    "scipy",
+    "subsampled",
+    "subsampling",
+    "vmax",
+    "vmin",
+    "ycbcr"
+  ]
+}
